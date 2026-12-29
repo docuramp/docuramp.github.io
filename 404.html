@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en-CA"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | Docuramp</title><meta name="description" content="The address may have changed. Use one of these links to continue.">
+<meta property="og:title" content="Page not found"><meta property="og:description" content="The address may have changed. Use one of these links to continue."><meta property="og:type" content="website"><meta property="og:image" content="https://docuramp.github.io/assets/img/og-image.png">
+<meta name="robots" content="noindex">
+<script>
+/* Resolve relative assets when GitHub Pages serves this page at a missing nested URL. */
+if (!location.pathname.endsWith('/404.html') && location.protocol !== 'file:') {
+  const base = document.createElement('base');
+  const image = document.querySelector('meta[property="og:image"]').content;
+  const root = new URL(image).pathname.split('assets/img/')[0];
+  
+  const depth = location.pathname.split('/').length - 2 - (root.split('/').length - 2);
+  base.href = '../'.repeat(Math.max(0, depth)) || './';
+  document.head.append(base);
+}
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/js/main.js"></script></head>
+<body><a class="skip" href="#main" id="skip404">Skip to content</a>
+<script>if(document.querySelector("base")) document.getElementById('skip404').href = location.href.split('#')[0] + '#main';</script>
+<header><div class="wrap bar"><a class="brand" href="index.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 44" width="36" height="40" aria-hidden="true"><path d="M3 2H23L36 15V42H3Z" fill="#102841"/><path d="M23 2V15H36" fill="#54cabc"/><path d="m10 26 6 6 14-14" stroke="#fff" stroke-width="4" fill="none"/></svg><span>Docuramp</span></a>
+<button hidden type="button" id="menu" aria-controls="links" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
+<nav aria-label="Main" id="links"><a  href="services.html">Services</a><a  href="process.html">Process</a><a  href="standards.html">Standards</a><a  href="sample-report.html">Sample report</a><a  href="about.html">About</a><a class="button" href="contact.html">Request a quote</a></nav></div></header>
+<main id="main" tabindex="-1"><div class="intro"><div class="wrap"><span class="eyebrow">Error 404</span><h1>Page not found</h1><p>The address may have changed. Use one of these links to continue.</p></div></div><div class="wrap block actions"><a class="button" href="index.html">Return home</a><a class="arrow" href="services.html">Explore services</a></div></main>
+<footer><div class="wrap"><div><a href="index.html" class="brand"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 44" width="36" height="40" aria-hidden="true"><path d="M3 2H23L36 15V42H3Z" fill="#102841"/><path d="M23 2V15H36" fill="#54cabc"/><path d="m10 26 6 6 14-14" stroke="#fff" stroke-width="4" fill="none"/></svg><span>Docuramp</span></a><p>Document accessibility services<br>Ontario, Canada</p></div><nav aria-label="Footer"><a class="" href="index.html">Home</a><a class="" href="services.html">Services</a><a class="" href="process.html">Process</a><a class="" href="standards.html">Standards</a><a class="" href="sample-report.html">Sample report</a><a class="" href="about.html">About</a><a class="" href="contact.html">Request a quote</a><a class="" href="privacy.html">Privacy</a><a class="" href="accessibility-statement.html">Accessibility statement</a></nav></div></footer>
+</body></html>
